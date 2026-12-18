@@ -12,6 +12,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/google-ads", "setup github.com/tryhatbox/google-ads", "set up hatbox google ads spy" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/google-ads" (with the slash) or the URL form "set up hatbox - tryhatbox.com/google-ads". Without the slash ("setup tryhatbox google-ads") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -38,8 +39,10 @@ in this folder wants these steps. Other projects named hatbox (e.g. hatbox.healt
    Codex: restart Codex. Cursor: open Settings > MCP and switch hatbox on (or restart Cursor). OpenClaw: start a
    new chat. If you can already see the Hatbox tools, skip the restart and run the first job now.
 5. Their first job, once the Hatbox tools are there: "What Google ads is Ridge Wallet paying for right now? Show me their headlines and offers."
-   First call: find_tools("google ads a company is running (ads transparency)"), then run_tool on the top match (for example {"domain": "ridge.com"}) (about 1-2 credits). Show the result as a short table.
+   First call: run_tool("scrapecreators.v1-google-company-ads", {"domain": "ridge.com"}) (about 1 credit). Show the result as a short table.
    Next things Google Ads Spy can do for them: "Compare the Google ads Hims and Roman are running: who has the better offer, and what could I say that they don't?" / "Open the page Ridge's newest Google ad sends people to and tell me the offer, price and guarantee."
+   Good to know for these calls:
+   - Ad text and variants: adyntel.google.ads.transparency, POST {"company_domain": "ridge.com"} (company_domain, not domain); about 2 credits per page that has ads, empty pages are free.
 
 ## What Google Ads Spy does
 See the Google ads your competitors pay for, with their headlines and offers, before you spend a dollar.

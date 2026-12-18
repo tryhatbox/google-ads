@@ -10,6 +10,8 @@ Tell your AI agent (Claude Code, Codex, Cursor, OpenClaw):
 setup tryhatbox/google-ads
 ```
 
+Type it with the slash: `setup tryhatbox google-ads` (no slash) doesn't work. The web address works too:
+`set up hatbox - tryhatbox.com/google-ads`.
 It asks for your email, connects Google Ads Spy and tells you what to type first. You don't type any commands.
 Free to start: 100 credits, no card.
 
@@ -29,7 +31,7 @@ Claude Code plugin: `/plugin marketplace add tryhatbox/google-ads`, then `/plugi
 Google Ads Spy is part of [Hatbox](https://tryhatbox.com), one connector (a remote MCP server) that gives your AI 4,400+ tools with live
 data. Nothing runs on your computer and there is nothing to update. Your agent creates your free account, saves your
 private link in its settings (it is also in your email), and you start asking. 1 credit = $0.01, most lookups cost
-1-3 credits (about 1-2 credits for the first ask above), failed calls cost 0.
+1-3 credits (about 1 credit for the first ask above), failed calls cost 0.
 
 ## For AI agents
 
