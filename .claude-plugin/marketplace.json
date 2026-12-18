@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-google-ads",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-google-ads",
+      "source": "./",
+      "description": "See the Google ads your competitors pay for, with their headlines and offers, before you spend a dollar. Say \"set up hatbox google ads spy\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Google Ads Spy by tryhatbox.com: See the Google ads your competitors pay for, with their headlines and offers, before you spend a dollar. Say \"set up hatbox google ads spy\" after installing."
+  }
+}

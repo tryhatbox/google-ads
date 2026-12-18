@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-google-ads",
+  "version": "1.0.0",
+  "description": "See the Google ads your competitors pay for, with their headlines and offers, before you spend a dollar. Say \"set up hatbox google ads spy\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/google-ads",
+  "repository": "https://github.com/tryhatbox/google-ads",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "google-ads"
+  ]
+}
